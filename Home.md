@@ -4,7 +4,7 @@ Currently this tools may not work sometimes. It's now not known what's the reaso
 ## What shouldn't work:
 avatar on latest version of WeChat
 
-## Everything else works with the following phone/OS:
+## (everything else) Work with the following phone/OS:
 + XiaoMi Mi 3W with android 4.4.4 (and some earlier versions)
 
 
