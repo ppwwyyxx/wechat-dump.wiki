@@ -11,3 +11,5 @@ avatar on latest version of WeChat
 
 ## What doesn't work:
 + Cannot get IMEI automatically with android 5.0 (see [#9](https://github.com/ppwwyyxx/wechat-dump/issues/9)). You can obtain it manually.
+
++ OnePlus One with CM12.1 (android 5.1), incorrect key. (see [#16](https://github.com/ppwwyyxx/wechat-dump/issues/16#issuecomment-170364660)
