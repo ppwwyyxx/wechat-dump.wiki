@@ -1,5 +1,5 @@
 # Does it work on your device?
-Currently this tools may not work sometimes. It's now not known what's the reason. Please share your experience whether it works or not with your device.
+Currently it may not work sometimes. It's not known what's the reason. Please share your experience whether it works or not with your device.
 
 
 ## Work with the following phone/OS:
