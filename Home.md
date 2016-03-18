@@ -6,8 +6,7 @@ avatar on latest version of WeChat
 
 ## (everything else) Work with the following phone/OS:
 + XiaoMi Mi 3W with android 4.4.4 (and some earlier versions)
-
-
++ Nexus 4 (mako) with Android 6.0.1 / CyanogenMod 13.0 (tested on 2016-03-18)
 
 ## What doesn't work:
 + Cannot get IMEI automatically with android 5.0 or above (see [#9](https://github.com/ppwwyyxx/wechat-dump/issues/9)). You can obtain it manually.
