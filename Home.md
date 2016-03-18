@@ -1,10 +1,8 @@
 # Does it work on your device?
 Currently this tools may not work sometimes. It's now not known what's the reason. Please share your experience whether it works or not with your device.
 
-## What shouldn't work:
-avatar on latest version of WeChat
 
-## (everything else) Work with the following phone/OS:
+## Work with the following phone/OS:
 + XiaoMi Mi 3W with android 4.4.4 (and some earlier versions)
 + Nexus 4 (mako) with Android 6.0.1 / CyanogenMod 13.0 (tested on 2016-03-18)
 
