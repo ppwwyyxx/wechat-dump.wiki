@@ -9,6 +9,8 @@ avatar on latest version of WeChat
 + Nexus 4 (mako) with Android 6.0.1 / CyanogenMod 13.0 (tested on 2016-03-18)
 
 ## What doesn't work:
-+ Cannot get IMEI automatically with android 5.0 or above (see [#9](https://github.com/ppwwyyxx/wechat-dump/issues/9)). You can obtain it manually.
++ Cannot get IMEI automatically with android 5.0 or above (see [#9](https://github.com/ppwwyyxx/wechat-dump/issues/9)). You can obtain it manually. (This should be fixed by #23, but I cannot test)
 
-+ OnePlus One with CM12.1 (android 5.1), incorrect key. (see [#16](https://github.com/ppwwyyxx/wechat-dump/issues/16#issuecomment-170364660))
++ OnePlus One with CM12.1 (android 5.1). incorrect key. (see [#16](https://github.com/ppwwyyxx/wechat-dump/issues/16#issuecomment-170364660))
+
++ Huawei H30-U10, WeChat 6.3.13. incorrect key (see [#21](https://github.com/ppwwyyxx/wechat-dump/issues/21)).
