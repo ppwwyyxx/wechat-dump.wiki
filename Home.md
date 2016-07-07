@@ -12,3 +12,5 @@ Currently it may not work sometimes. It's not known what's the reason. Please sh
 + OnePlus One with CM12.1 (android 5.1). incorrect key. (see [#16](https://github.com/ppwwyyxx/wechat-dump/issues/16#issuecomment-170364660))
 
 + Huawei H30-U10, WeChat 6.3.13. incorrect key (see [#21](https://github.com/ppwwyyxx/wechat-dump/issues/21)).
+
++ Meizu MX4, incorrect key (see [#21](https://github.com/ppwwyyxx/wechat-dump/issues/21)).
