@@ -7,6 +7,7 @@ Currently it may not work sometimes. It's not known what's the reason. Please sh
 + Nexus 4 (mako) with Android 6.0.1 / CyanogenMod 13.0 (tested on 2016-03-18)
 + LG Optimus 4X HD with Android 4.4.4 Omni Rom
 + Sony Xperia J (ST26i) with Android 4.1.2, under WeChat 6.3 and 5.2.
++ Huawei C8813Q with Android 4.1.2, WeChat 6.3.23.
 
 ## What doesn't work:
 + Cannot get IMEI automatically with android 5.0 or above (see [#9](https://github.com/ppwwyyxx/wechat-dump/issues/9)). You can obtain it manually. (This should be fixed by #23, but I cannot test)
