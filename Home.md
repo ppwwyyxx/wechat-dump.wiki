@@ -19,3 +19,5 @@ Currently it may not work sometimes. It's not known what's the reason. Please sh
 + Meizu MX4, incorrect key (see [#21](https://github.com/ppwwyyxx/wechat-dump/issues/21)).
 
 + Huawei Honor6 L, android 4.4.2, wechat 6.3.23. incorrect key (see [#34](https://github.com/ppwwyyxx/wechat-dump/issues/34))
+
+You can try the [password cracker](https://github.com/chg-hou/EnMicroMsg.db-Password-Cracker) to find the key.
