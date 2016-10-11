@@ -17,3 +17,5 @@ Currently it may not work sometimes. It's not known what's the reason. Please sh
 + Huawei H30-U10, WeChat 6.3.13. incorrect key (see [#21](https://github.com/ppwwyyxx/wechat-dump/issues/21)).
 
 + Meizu MX4, incorrect key (see [#21](https://github.com/ppwwyyxx/wechat-dump/issues/21)).
+
++ Huawei Honor6 L, android 4.4.2, wechat 6.3.23. incorrect key (see [#34](https://github.com/ppwwyyxx/wechat-dump/issues/34))
