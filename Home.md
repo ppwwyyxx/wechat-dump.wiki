@@ -9,6 +9,7 @@ Currently it may not work sometimes. It's not known what's the reason. Please sh
 + Sony Xperia J (ST26i) with Android 4.1.2, under WeChat 6.3 and 5.2.
 + Huawei C8813Q with Android 4.1.2, WeChat 6.3.23.
 + Nexus 6 with Android 7.0
++ Meizu MX4 Pro with Flyme6.1.0.0 (Android 5.1.1), WeChat 6.5.8
 
 ## What doesn't work:
 + Cannot get IMEI automatically with android 5.0 or above (see [#9](https://github.com/ppwwyyxx/wechat-dump/issues/9)). You can obtain it manually. (This should be fixed by #23, but I cannot test)
