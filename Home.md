@@ -11,7 +11,7 @@ Work with the following phone/OS:
     Nexus 6 with Android 7.0
     Meizu MX4 Pro with Flyme6.1.0.0 (Android 5.1.1), WeChat 6.5.8
     Redmi 4 Prime (markw) with Android 7.1.1 (ResurrectionRemix 5.8.5) and WeChat 6.5.19 (need to change busybox tar and busybox base64 to tar and base64 in android-interact.sh respectively, because RR-OS uses standalone binaries for those commands instead of BusyBox)
-    Redmi Note 4 Global, WeChat 6.6.7, need to use second IMEI from `adb shell service call iphonesubinfo 3` (it can also be found in `CompatibleInfo.cfg`
+    Redmi Note 4 Global, WeChat 6.6.7, need to use second IMEI from `adb shell service call iphonesubinfo 3` (it can also be found in `CompatibleInfo.cfg`)
 
 What doesn't work:
 
