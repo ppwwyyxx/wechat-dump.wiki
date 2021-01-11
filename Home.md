@@ -2,6 +2,7 @@ Does it work on your device?
 
 Sometimes it may not work. However, the developer does not have different phones / versions of WeChat to test. 
 Here we list out the environment where this project has successfully worked:
+
     XiaoMi 4 with android 6.0.1/Mokee, Wechat 7.0.13 (2021.01.11, no avatar)
     XiaoMi Mi5 with android 8.0.0, WeChat 7.0.15
     Nexus 4 (mako) with Android 6.0.1 / CyanogenMod 13.0 (tested on 2016-03-18)
