@@ -13,7 +13,7 @@ Here we list out the environment where this project has successfully worked:
     Meizu MX4 Pro with Flyme6.1.0.0 (Android 5.1.1), WeChat 6.5.8
     Redmi 4 Prime (markw) with Android 7.1.1 (ResurrectionRemix 5.8.5) and WeChat 6.5.19 (need to change busybox tar and busybox base64 to tar and base64 in android-interact.sh respectively, because RR-OS uses standalone binaries for those commands instead of BusyBox)
     Redmi Note 4 Global, WeChat 6.6.7, need to use second IMEI from `adb shell service call iphonesubinfo 3` (it can also be found in `CompatibleInfo.cfg`)
-
+    OnePlus 5t OxygenOS 9.0.11 Android 9. Decrypted successfully, IMEI is the IMEI of Slot1 + 1. Why you need to add 1, I have no idea, decrypt found it automatically. With WeChat 7.0.21, I managed to extract chats, but not format HTML, as all voice, avatar, etc. directories are missing. 
 
 What to do if anything doesn't work?
 
