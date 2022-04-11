@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 Does it work on your device?
 
 Sometimes it may not work. However, the developer does not have different phones / versions of WeChat to test. 
